@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ruaka Movers and Transport | House Moving Services in Ruaka & Nairobi</title>
+<meta name="description" content="Ruaka Movers and Transport offers professional house moving and household goods relocation services in Ruaka, Kiambu and Nairobi. Call 0722674398 for fast booking.">
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f9f9f9;
+    color: #222;
+}
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+header {
+    background: #0b5ed7;
+    color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+}
+header h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+header p {
+    font-size: 18px;
+}
+.cta-buttons a {
+    display: inline-block;
+    margin: 10px;
+    padding: 14px 22px;
+    background: #25d366;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 18px;
+}
+.cta-buttons a.call {
+    background: #ffc107;
+    color: #000;
+}
+.section {
+    background: #fff;
+    margin-top: 20px;
+    padding: 30px;
+    border-radius: 8px;
+}
+.section h2 {
+    color: #0b5ed7;
+    margin-bottom: 15px;
+}
+ul {
+    padding-left: 20px;
+}
+.footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+.fixed-buttons {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+}
+.fixed-buttons a {
+    display: block;
+    margin-top: 10px;
+    padding: 15px;
+    border-radius: 50px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+}
+.fixed-buttons .call {
+    background: #0b5ed7;
+}
+.fixed-buttons .whatsapp {
+    background: #25d366;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Professional House Moving Services in Ruaka & Nairobi</h1>
+    <p>Safe, affordable and stress-free relocation of household goods</p>
+    <div class="cta-buttons">
+        <a href="tel:0722674398" class="call">📞 Call Now: 0722674398</a>
+        <a href="https://wa.me/254722674398" target="_blank">💬 WhatsApp for Instant Quote</a>
+    </div>
+    <p>Same-day & next-day house moves available</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Why Choose Ruaka Movers and Transport</h2>
+        <ul>
+            <li>Experienced and reliable house movers</li>
+            <li>Careful handling of furniture and appliances</li>
+            <li>Affordable and transparent pricing</li>
+            <li>Fast response across Ruaka & Nairobi</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>House Moving Services</h2>
+        <p>We specialize in moving household goods only, including:</p>
+        <ul>
+            <li>Beds, mattresses and wardrobes</li>
+            <li>Sofas, tables and household furniture</li>
+            <li>Fridges, cookers and washing machines</li>
+            <li>Boxes, cartons and personal items</li>
+            <li>Complete house moves (bedsitters to family homes)</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>How It Works</h2>
+        <ol>
+            <li>Call or WhatsApp us on <strong>0722674398</strong></li>
+            <li>Share your location and house size</li>
+            <li>Get a clear and fair price estimate</li>
+            <li>Our movers arrive and handle everything</li>
+        </ol>
+    </div>
+
+    <div class="section">
+        <h2>Areas We Serve</h2>
+        <p>
+            Ruaka, Kiambu, Westlands, Kilimani, Kikuyu and Karen.
+        </p>
+        <p>
+            Moving outside these areas? Call us to confirm availability.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Book Your Move Today</h2>
+        <p>Planning to move house? Get fast, professional help now.</p>
+        <div class="cta-buttons">
+            <a href="tel:0722674398" class="call">📞 Call 0722674398</a>
+            <a href="https://wa.me/254722674398" target="_blank">💬 WhatsApp Us</a>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p><strong>Ruaka Movers and Transport</strong></p>
+    <p>House Moving & Household Goods Relocation</p>
+    <p>Phone: 0722674398</p>
+    <p>Operating Hours: 7:00am – 7:00pm (Daily)</p>
+</div>
+
+<div class="fixed-buttons">
+    <a href="tel:0722674398" class="call">📞 Call</a>
+    <a href="https://wa.me/254722674398" target="_blank" class="whatsapp">💬 WhatsApp</a>
+</div>
+
+</body>
+</html>
